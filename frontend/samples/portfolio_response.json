@@ -1,0 +1,53 @@
+{
+  "success": true,
+  "data": {
+    "userId": "user_demo_123",
+    "totalValue": 125000.5,
+    "totalChange": 3250.75,
+    "totalChangePercent": 2.67,
+    "assets": [
+      {
+        "assetId": "BTC",
+        "quantity": 1.5,
+        "avgBuyPrice": 41000,
+        "currentPrice": 43250.5,
+        "value": 64875.75,
+        "change": 3375.75,
+        "changePercent": 5.48
+      },
+      {
+        "assetId": "NVDA",
+        "quantity": 50,
+        "avgBuyPrice": 450,
+        "currentPrice": 485.2,
+        "value": 24260,
+        "change": 1760,
+        "changePercent": 7.82
+      },
+      {
+        "assetId": "AAPL",
+        "quantity": 100,
+        "avgBuyPrice": 170,
+        "currentPrice": 178.45,
+        "value": 17845,
+        "change": 845,
+        "changePercent": 4.97
+      },
+      {
+        "assetId": "ETH",
+        "quantity": 10,
+        "avgBuyPrice": 2600,
+        "currentPrice": 2650.75,
+        "value": 26507.5,
+        "change": 507.5,
+        "changePercent": 1.95
+      }
+    ],
+    "watchlist": [
+      "TSLA",
+      "MSFT",
+      "GOOGL",
+      "SOL"
+    ]
+  }
+}
