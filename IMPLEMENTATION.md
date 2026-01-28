@@ -10,7 +10,7 @@
 
 ### Assets Page (`/assets`)
 - [x] Assets Table - unified view of stocks and crypto
-- [x] Displays: symbol, name, price, change %, volume
+- [x] Displays: symbol, name, price, change %, volume  (Extra - added type column for nicer UX)
 - [x] Color coding for positive/negative changes
 - [x] Filter buttons: All / Stocks Only / Crypto Only
 - [x] Sortable columns (price, change %, volume)
